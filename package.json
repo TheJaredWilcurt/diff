@@ -37,6 +37,10 @@
     "vite-plugin-vue-devtools": "^8.2.1",
     "vue-dev-tools-accessibility": "^0.5.7"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheJaredWilcurt/diff.git"
+  },
   "allowScripts": {
     "unrs-resolver@1.12.2": true
   },
